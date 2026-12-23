@@ -1,0 +1,3 @@
+# Only for Hostinger; Cloudflare must not publish them.
+.htaccess
+api/contact.php
